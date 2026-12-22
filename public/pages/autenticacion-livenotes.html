@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Métodos de Autenticación - LiveNotes</title>
+<style>body{margin:0;background:#282C33;font-family:"Fira Code",ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.privacy-content strong{color:#fff}.privacy-content a{color:#ff8a8a}
+@media(max-width:640px){.privacy-content{padding:0 1.1rem!important;margin:1.5rem auto!important}.privacy-content h1{font-size:1.7rem!important}.privacy-content h2{font-size:1.3rem!important}.privacy-highlight{padding:1.1rem!important}.privacy-content ul,.privacy-content ol{margin-left:0!important;padding-left:1.3rem}.privacy-table th,.privacy-table td{padding:.5rem!important;font-size:.8rem}}
+
+        .privacy-content {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            color: #ABB2BF;
+            line-height: 1.8;
+        }
+
+        .privacy-content h1 {
+            color: #fff;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content h2 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid #ff5858;
+            padding-left: 1rem;
+        }
+
+        .privacy-content h3 {
+            color: #fff;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-content p {
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-highlight {
+            background: rgba(255, 88, 88, 0.1);
+            border-left: 3px solid #ff5858;
+            padding: 3rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .auth-method-card {
+            background: rgba(171, 178, 191, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border: 1px solid rgba(171, 178, 191, 0.2);
+        }
+
+        .auth-method-card h3 {
+            color: #ff5858;
+            margin-top: 0;
+        }
+
+        .contact-box {
+            background: rgba(171, 178, 191, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border: 1px solid rgba(171, 178, 191, 0.2);
+        }
+
+        .contact-box a {
+            color: #ff5858;
+            text-decoration: none;
+            border-bottom: 1px solid #ff5858;
+        }
+
+        .btn-back {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #ABB2BF;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border: 1px solid #ff5858;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: rgba(255, 88, 88, 0.1);
+            color: #fff;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .feature-list li:before {
+            content: "✓ ";
+            color: #ff5858;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+<div class="privacy-content">
+                <h1>Métodos de Autenticación - LiveNotes</h1>
+                <p><strong>Desarrollador:</strong> Jean Escobar</p>
+                <p><strong>Aplicación:</strong> LiveNotes</p>
+                <p><strong>Última actualización:</strong> 17 de enero de 2026</p>
+
+                <div class="privacy-highlight">
+                    LiveNotes ofrece dos métodos seguros de autenticación para que puedas acceder a tu cuenta y
+                    sincronizar tus notas de voz en todos tus dispositivos.
+                </div>
+
+                <h2>1. Métodos de Autenticación Disponibles</h2>
+                <p>
+                    LiveNotes utiliza <strong>Supabase GoTrue</strong> como sistema de autenticación, lo que garantiza
+                    que tus credenciales estén protegidas con los más altos estándares de seguridad. Puedes elegir
+                    entre dos métodos para crear tu cuenta y acceder a la aplicación:
+                </p>
+
+                <div class="auth-method-card">
+                    <h3>Método 1: Registro con Nombre, Correo Electrónico y Contraseña</h3>
+                    <p>
+                        Este es el método tradicional de registro que te permite crear una cuenta personalizada con tus
+                        propias
+                        credenciales.
+                    </p>
+                    <p><strong>Información requerida:</strong></p>
+                    <ul class="feature-list">
+                        <li><strong>Nombre de usuario:</strong> Tu nombre completo o el nombre que desees mostrar en la
+                            aplicación</li>
+                        <li><strong>Correo electrónico:</strong> Una dirección de correo válida que será tu
+                            identificador único
+                        </li>
+                        <li><strong>Contraseña:</strong> Una contraseña segura de tu elección (mínimo 6 caracteres)</li>
+                    </ul>
+                    <p><strong>Proceso de registro:</strong></p>
+                    <ol>
+                        <li>Abre la aplicación LiveNotes</li>
+                        <li>Toca el botón "Crear cuenta" o "Sign up"</li>
+                        <li>Selecciona "Registrarse con correo electrónico"</li>
+                        <li>Ingresa tu nombre, correo electrónico y contraseña</li>
+                        <li>Acepta los términos de servicio y política de privacidad</li>
+                        <li>Toca "Crear cuenta"</li>
+                        <li>Verifica tu correo electrónico (recibirás un email de confirmación)</li>
+                        <li>¡Listo! Ya puedes iniciar sesión</li>
+                    </ol>
+                    <p><strong>Seguridad:</strong></p>
+                    <ul>
+                        <li>Tu contraseña se almacena de forma cifrada (hash) y nunca en texto plano</li>
+                        <li>Puedes restablecer tu contraseña en cualquier momento desde la app</li>
+                        <li>Las sesiones se gestionan mediante tokens JWT seguros</li>
+                    </ul>
+                </div>
+
+                <div class="auth-method-card">
+                    <h3>Método 2: Autenticación con Google (OAuth 2.0)</h3>
+                    <p>
+                        Puedes iniciar sesión de forma rápida y segura utilizando tu cuenta de Google existente,
+                        sin necesidad de crear una nueva contraseña.
+                    </p>
+                    <p><strong>Información requerida:</strong></p>
+                    <ul class="feature-list">
+                        <li><strong>Cuenta de Google:</strong> Una cuenta de Google activa (Gmail, Google Workspace,
+                            etc.)</li>
+                        <li><strong>Correo electrónico:</strong> Se obtiene automáticamente de tu cuenta de Google</li>
+                        <li><strong>Nombre de usuario:</strong> Se importa desde tu perfil de Google</li>
+                    </ul>
+                    <p><strong>Proceso de autenticación:</strong></p>
+                    <ol>
+                        <li>Abre la aplicación LiveNotes</li>
+                        <li>Toca el botón "Iniciar sesión con Google"</li>
+                        <li>Selecciona la cuenta de Google que deseas usar</li>
+                        <li>Autoriza a LiveNotes a acceder a tu información básica de perfil (nombre y correo)</li>
+                        <li>Acepta los términos de servicio y política de privacidad</li>
+                        <li>¡Listo! Tu cuenta se crea automáticamente y puedes comenzar a usar LiveNotes</li>
+                    </ol>
+                    <p><strong>Ventajas de usar Google OAuth:</strong></p>
+                    <ul>
+                        <li>No necesitas recordar otra contraseña</li>
+                        <li>Inicio de sesión más rápido en todos tus dispositivos</li>
+                        <li>Aprovecha la seguridad de dos factores (2FA) de Google</li>
+                        <li>Actualización automática de tu información de perfil</li>
+                    </ul>
+                    <p><strong>Información que LiveNotes obtiene de Google:</strong></p>
+                    <ul>
+                        <li><strong>Nombre completo:</strong> Para personalizar tu experiencia en la app</li>
+                        <li><strong>Correo electrónico:</strong> Para identificar tu cuenta de forma única</li>
+                        <li><strong>Foto de perfil (opcional):</strong> Si decides compartirla</li>
+                    </ul>
+                    <div class="privacy-highlight">
+                        <strong>Importante:</strong> LiveNotes NO tiene acceso a tu contraseña de Google, no puede leer
+                        tus correos electrónicos, ni acceder a ningún otro servicio de Google. Solo utilizamos la
+                        información
+                        básica de perfil que autorizas explícitamente.
+                    </div>
+                </div>
+
+                <h2>2. Cambio entre Métodos de Autenticación</h2>
+                <p>
+                    Una vez que creas tu cuenta con cualquiera de los dos métodos, <strong>ese será tu método de inicio
+                        de
+                        sesión
+                        permanente</strong> para esa cuenta específica.
+                </p>
+                <ul>
+                    <li>Si creaste tu cuenta con correo y contraseña, siempre deberás iniciar sesión con ese método</li>
+                    <li>Si creaste tu cuenta con Google, siempre deberás iniciar sesión con Google</li>
+                    <li>No es posible vincular o convertir una cuenta de un método a otro</li>
+                    <li>Si deseas usar un método diferente, deberás crear una nueva cuenta</li>
+                </ul>
+
+                <h2>3. Seguridad y Protección de Datos</h2>
+                <p>
+                    Independientemente del método de autenticación que elijas, LiveNotes implementa múltiples capas de
+                    seguridad para proteger tu cuenta:
+                </p>
+
+                <h3>Infraestructura de Seguridad</h3>
+                <ul>
+                    <li><strong>Supabase GoTrue:</strong> Sistema de autenticación de nivel empresarial</li>
+                    <li><strong>Cifrado HTTPS:</strong> Todas las comunicaciones están cifradas con TLS 1.3</li>
+                    <li><strong>Tokens JWT:</strong> Sesiones seguras con expiración automática</li>
+                    <li><strong>Refresh Tokens:</strong> Renovación automática de sesiones sin comprometer la seguridad
+                    </li>
+                    <li><strong>Rate Limiting:</strong> Protección contra ataques de fuerza bruta</li>
+                </ul>
+
+                <h3>Gestión de Sesiones</h3>
+                <ul>
+                    <li>Las sesiones expiran automáticamente después de cierto tiempo de inactividad</li>
+                    <li>Puedes cerrar sesión manualmente desde la configuración de la app</li>
+                    <li>Es posible cerrar sesión en todos los dispositivos simultáneamente</li>
+                    <li>Los tokens de sesión se invalidan al cambiar tu contraseña</li>
+                </ul>
+
+                <h2>4. Recuperación de Cuenta</h2>
+
+                <h3>Si usas Correo y Contraseña:</h3>
+                <ul>
+                    <li>Puedes restablecer tu contraseña desde la pantalla de inicio de sesión</li>
+                    <li>Recibirás un enlace de recuperación en tu correo electrónico</li>
+                    <li>El enlace expira después de 24 horas por seguridad</li>
+                    <li>Puedes solicitar un nuevo enlace si el anterior expira</li>
+                </ul>
+
+                <h3>Si usas Google OAuth:</h3>
+                <ul>
+                    <li>Tu acceso depende de tu cuenta de Google</li>
+                    <li>Si pierdes acceso a tu cuenta de Google, contacta al soporte de Google</li>
+                    <li>LiveNotes no puede restablecer el acceso a cuentas vinculadas con Google</li>
+                </ul>
+
+                <h2>5. Eliminación de Cuenta</h2>
+                <p>
+                    Sin importar el método de autenticación que uses, puedes eliminar tu cuenta y todos tus datos en
+                    cualquier momento directamente desde la aplicación.
+                </p>
+                <p>
+                    Para más información sobre cómo eliminar tu cuenta, visita nuestra
+                    <a href="eliminar-cuenta-livenotes.html"
+                        style="color: #ff5858; text-decoration: none; border-bottom: 1px solid #ff5858;">
+                        Página de Eliminación de Cuenta
+                    </a>.
+                </p>
+
+                <h2>6. Cumplimiento y Normativas</h2>
+                <p>
+                    Nuestro sistema de autenticación cumple con las siguientes regulaciones y estándares:
+                </p>
+                <ul>
+                    <li><strong>RGPD (Reglamento General de Protección de Datos):</strong> Normativa europea de
+                        protección de
+                        datos</li>
+                    <li><strong>CCPA (California Consumer Privacy Act):</strong> Ley de privacidad de California</li>
+                    <li><strong>OAuth 2.0:</strong> Estándar de la industria para autorización segura</li>
+                    <li><strong>JWT (JSON Web Tokens):</strong> Estándar RFC 7519 para tokens de acceso</li>
+                </ul>
+
+                <h2>7. Contacto y Soporte</h2>
+                <div class="contact-box">
+                    <p>
+                        Si tienes problemas con tu autenticación, necesitas ayuda para iniciar sesión o tienes
+                        preguntas sobre seguridad, puedes contactarnos:
+                    </p>
+                    <p>
+                        <strong>Email de soporte:</strong>
+                        <a href="mailto:jeanescobar10@hotmail.com">jeanescobar10@hotmail.com</a>
+                    </p>
+                    <p>
+                        <strong>Desarrollador:</strong> Jean Escobar
+                    </p>
+                    <p>
+                        <strong>Tiempo de respuesta:</strong> Responderemos tu consulta en un plazo máximo de 48 horas
+                        hábiles.
+                    </p>
+                </div>
+
+                <h2>8. Información Adicional</h2>
+                <p>
+                    Para más información sobre cómo LiveNotes maneja tus datos personales, consulta nuestra
+                    <a href="privacidad-livenotes.html"
+                        style="color: #ff5858; text-decoration: none; border-bottom: 1px solid #ff5858;">
+                        Política de Privacidad completa
+                    </a>.
+                </p>
+            </div>
+</body>
+</html>
