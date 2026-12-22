@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad - LiveNotes</title>
+<style>body{margin:0;background:#282C33;font-family:"Fira Code",ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.privacy-content strong{color:#fff}.privacy-content a{color:#ff8a8a}
+@media(max-width:640px){.privacy-content{padding:0 1.1rem!important;margin:1.5rem auto!important}.privacy-content h1{font-size:1.7rem!important}.privacy-content h2{font-size:1.3rem!important}.privacy-highlight{padding:1.1rem!important}.privacy-content ul,.privacy-content ol{margin-left:0!important;padding-left:1.3rem}.privacy-table th,.privacy-table td{padding:.5rem!important;font-size:.8rem}}
+
+        .privacy-content {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            color: #ABB2BF;
+            line-height: 1.8;
+        }
+
+        .privacy-content h1 {
+            color: #fff;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content h2 {
+            color: #fff;
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid #ff5858;
+            padding-left: 1rem;
+        }
+
+        .privacy-content h3 {
+            color: #fff;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-content p {
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .privacy-highlight {
+            background: rgba(255, 88, 88, 0.1);
+            border-left: 3px solid #ff5858;
+            padding: 3rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .privacy-date {
+            color: #ff5858;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .contact-box {
+            background: rgba(171, 178, 191, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            border: 1px solid rgba(171, 178, 191, 0.2);
+        }
+
+        .contact-box a {
+            color: #ff5858;
+            text-decoration: none;
+            border-bottom: 1px solid #ff5858;
+        }
+
+        .btn-back {
+            display: inline-block;
+            margin-top: 2rem;
+            color: #ABB2BF;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border: 1px solid #ff5858;
+            transition: all 0.3s ease;
+        }
+
+        .btn-back:hover {
+            background: rgba(255, 88, 88, 0.1);
+            color: #fff;
+        }
+
+        .privacy-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: rgba(171, 178, 191, 0.05);
+        }
+
+        .privacy-table thead {
+            background: rgba(255, 88, 88, 0.1);
+        }
+
+        .privacy-table th {
+            color: #fff;
+            padding: 1rem;
+            text-align: left;
+            border: 1px solid rgba(171, 178, 191, 0.2);
+            font-weight: 500;
+        }
+
+        .privacy-table td {
+            padding: 1rem;
+            border: 1px solid rgba(171, 178, 191, 0.2);
+        }
+
+        .privacy-table tr:hover {
+            background: rgba(255, 88, 88, 0.05);
+        }
+    </style>
+</head>
+<body>
+<div class="privacy-content">
+                <h1>Política de Privacidad - LiveNotes</h1>
+                <div class="privacy-highlight">
+                    <strong>Versión 1.0</strong><br>
+                    <span class="privacy-date">Fecha de entrada en vigor: 15 de enero de 2026</span>
+                </div>
+
+                <h2>1. INTRODUCCIÓN</h2>
+                <p>LiveNotes ("la Aplicación") es una aplicación móvil que permite a los usuarios grabar, transcribir,
+                    resumir y gestionar notas de audio. Esta Política de Privacidad describe cómo recopilamos,
+                    utilizamos, almacenamos y protegemos tu información personal cuando utilizas nuestra Aplicación.</p>
+                <p>Nos comprometemos a proteger tu privacidad y garantizar que tengas una experiencia transparente y
+                    segura.</p>
+
+                <h2>2. INFORMACIÓN QUE RECOPILAMOS</h2>
+                <p><strong>Nota importante:</strong> LiveNotes depende de servicios externos para transcribir audio
+                    (OpenAI Whisper) y generar resúmenes (Groq Llama). Tus audios y transcripciones se procesan en
+                    servidores de terceros como parte esencial del servicio.</p>
+
+                <h3>2.1 Información de Autenticación</h3>
+                <ul>
+                    <li>Método de autenticación: Google OAuth 2.0 o registro manual con nombre, email y contraseña</li>
+                    <li>Nombre de usuario: Tu nombre completo o el nombre que elijas mostrar en la aplicación (requerido
+                        para ambos métodos)</li>
+                    <li>Email: Tu dirección de correo electrónico (requerida para ambos métodos)</li>
+                    <li>Contraseña: Solo requerida si utilizas registro manual (en autenticación Google no se almacena
+                        contraseña)</li>
+                    <li>Identificador único de usuario (User ID): Generado por Supabase GoTrue para identificarte de
+                        forma segura</li>
+                    <li>Tokens de autenticación: Utilizados para mantener tu sesión segura</li>
+                </ul>
+
+                <h3>2.2 Información de Grabaciones y Notas</h3>
+                <ul>
+                    <li>Contenido de audio: Archivos de audio que grabes mediante la Aplicación</li>
+                    <li>Transcripciones: Texto generado a partir de tus grabaciones de audio</li>
+                    <li>Resúmenes generados: Análisis automático de tus notas (resumen general, perspectivas, acciones
+                        recomendadas)</li>
+                    <li>Metadatos de notas: Título, fecha de creación, duración, tags, folder asociada</li>
+                    <li>Contenido textual: Notas, títulos y cualquier texto que ingreses manualmente</li>
+                </ul>
+
+                <h3>2.3 Información de Uso</h3>
+                <ul>
+                    <li>Datos de carpetas: Estructura de carpetas que creas para organizar tus notas</li>
+                    <li>Historial de acciones: Cambios en notas (creación, edición, eliminación), estados de
+                        transcripción</li>
+                    <li>Datos de uso: Minutos de audio consumidos, almacenamiento utilizado (para el dashboard de uso)
+                    </li>
+                </ul>
+
+                <h3>2.4 Permisos del Dispositivo</h3>
+                <ul>
+                    <li>Micrófono: Necesario para grabar audio</li>
+                    <li>Almacenamiento local: Para cachear datos offline (transcripciones, resúmenes, PDFs)</li>
+                    <li>Notificaciones: Para notificarte sobre estados de sincronización y tareas completadas</li>
+                    <li>Estado de red: Para determinar conectividad y funcionamiento offline</li>
+                </ul>
+
+                <h2>3. CÓMO UTILIZAMOS TU INFORMACIÓN</h2>
+                <h3>3.1 Provisión del Servicio</h3>
+                <ul>
+                    <li>Almacenar y recuperar tus grabaciones, transcripciones y resúmenes</li>
+                    <li>Permitirte organizar notas en carpetas</li>
+                    <li>Generar análisis y resúmenes automáticos de tus contenidos</li>
+                    <li>Exportar notas a PDF</li>
+                </ul>
+
+                <h3>3.2 Mejora del Servicio</h3>
+                <ul>
+                    <li>Análisis de uso (no identificable personalmente) para mejorar funcionalidades</li>
+                    <li>Debugging y resolución de errores técnicos</li>
+                    <li>Optimización del rendimiento de la aplicación</li>
+                </ul>
+
+                <h3>3.3 Comunicaciones</h3>
+                <ul>
+                    <li>Notificaciones sobre estados de sincronización</li>
+                    <li>Alertas de errores críticos</li>
+                </ul>
+
+                <h2>4. ALMACENAMIENTO Y UBICACIÓN DE DATOS</h2>
+                <h3>4.1 Base de datos</h3>
+                <ul>
+                    <li><strong>Proveedor:</strong> Supabase (infraestructura basada en PostgreSQL)</li>
+                    <li><strong>Ubicación:</strong> EU-WEST-1 (Europa)</li>
+                    <li><strong>Encriptación:</strong> Datos en tránsito encriptados con TLS/SSL (HTTPS). Datos en
+                        reposo encriptados en Supabase.</li>
+                    <li><strong>Backups:</strong> No realizamos backups automáticos en servidores externos. Los datos se
+                        almacenan solo en el servidor principal.</li>
+                </ul>
+
+                <h3>4.2 Almacenamiento de Archivos (Audio)</h3>
+                <ul>
+                    <li><strong>Proveedor:</strong> Supabase Storage</li>
+                    <li><strong>Estructura:</strong> {userId}/{recordingId}.ogg (archivos organizados por usuario)</li>
+                    <li><strong>Acceso:</strong> Solo tú puedes acceder a tus archivos mediante tokens de autenticación
+                    </li>
+                </ul>
+
+                <h3>4.3 Almacenamiento Local</h3>
+                <p>Los datos se cachean localmente en tu dispositivo usando Room Database (Android). Este almacenamiento
+                    local puede sincronizarse cuando hay conexión a internet.</p>
+
+                <h3>4.4 Backups y exportación</h3>
+                <p>LiveNotes permite exportar tus transcripciones en formato PDF para que generes tus propios respaldos.
+                    No realizamos copias de seguridad automáticas; es responsabilidad del usuario descargar y resguardar
+                    sus exportaciones.</p>
+
+                <h2>5. COMPARTIR Y TRANSFERENCIA DE DATOS</h2>
+                <h3>5.1 Terceros que Acceden a tu Información</h3>
+                <strong>Supabase (Backend-as-a-Service)</strong>
+                <ul>
+                    <li><strong>Proveedor:</strong> Supabase Inc.</li>
+                    <li><strong>Datos:</strong> Tu email, ID de usuario, todas las notas, transcripciones y audio</li>
+                    <li><strong>Contrato:</strong> Supabase opera bajo la Política de Privacidad de Supabase y acuerdos
+                        de procesamiento de datos. <a href="https://supabase.com/privacy" target="_blank"
+                            style="color: #ff5858;">Link: https://supabase.com/privacy</a></li>
+                </ul>
+
+                <strong>Transcripción de audio (OpenAI Whisper)</strong>
+                <ul>
+                    <li><strong>Proveedor:</strong> OpenAI Whisper API (vía Supabase)</li>
+                    <li><strong>Datos:</strong> Archivo de audio OGG para conversión a texto</li>
+                    <li><strong>Propósito:</strong> Transcribir audio a texto. <a href="https://openai.com/privacy/"
+                            target="_blank" style="color: #ff5858;">Link: https://openai.com/privacy/</a></li>
+                    <li><strong>Nota:</strong> La transcripción ocurre cuando hay conexión a internet; la app funciona
+                        offline first con caché local.</li>
+                </ul>
+
+                <strong>Generación de resúmenes (Groq Llama)</strong>
+                <ul>
+                    <li><strong>Proveedor:</strong> Groq (Llama API)</li>
+                    <li><strong>Datos:</strong> Solo la transcripción de texto (no se envía el audio)</li>
+                    <li><strong>Propósito:</strong> Crear resúmenes, perspectivas y acciones recomendadas. <a
+                            href="https://groq.com/privacy/" target="_blank" style="color: #ff5858;">Link:
+                            https://groq.com/privacy/</a></li>
+                </ul>
+
+                <strong>Servicios de Google (Autenticación)</strong>
+                <ul>
+                    <li><strong>Proveedor:</strong> Google LLC</li>
+                    <li><strong>Datos:</strong> Tu email y token de autenticación OAuth</li>
+                    <li><strong>Propósito:</strong> Autenticación segura. <a href="https://policies.google.com/privacy"
+                            target="_blank" style="color: #ff5858;">Link: https://policies.google.com/privacy</a></li>
+                </ul>
+
+                <h3>5.2 Información que NO Compartimos</h3>
+                <ul>
+                    <li>No vendemos tu información a terceros publicitarios</li>
+                    <li>No compartimos con proveedores de análisis (Google Analytics, etc.) información identificable
+                        personalmente</li>
+                    <li>No realizamos transferencias internacionales sin tu consentimiento, excepto según lo requerido
+                        por ley</li>
+                </ul>
+
+                <h3>5.3 Requisitos Legales</h3>
+                <p>Podemos divulgar información si lo requiere la ley, una orden judicial, o si es necesario para
+                    proteger derechos, privacidad, seguridad o propiedad.</p>
+
+                <h2>6. SEGURIDAD DE DATOS</h2>
+                <h3>6.1 Medidas de Seguridad</h3>
+                <ul>
+                    <li><strong>Autenticación JWT:</strong> Tokens seguros para cada sesión</li>
+                    <li><strong>Encriptación en tránsito:</strong> TLS 1.2+</li>
+                    <li><strong>Control de acceso:</strong> Row-Level Security (RLS) en Supabase garantiza que solo veas
+                        tus propios datos</li>
+                    <li><strong>Validación de permisos:</strong> Cada operación se valida en el servidor</li>
+                </ul>
+
+                <h3>6.2 Vulnerabilidades</h3>
+                <p>Aunque implementamos medidas de seguridad estándar, ningún sistema es 100% seguro. Te recomendamos:
+                    usar contraseñas fuertes, no compartir tu cuenta, mantener tu dispositivo actualizado.</p>
+
+                <h2>7. TUS DERECHOS Y OPCIONES</h2>
+                <p>Para conocer los métodos de autenticación disponibles, consulta nuestra <a
+                        href="autenticacion-livenotes.html"
+                        style="color: #ff5858; text-decoration: none; border-bottom: 1px solid #ff5858;">Página de
+                        Métodos de Autenticación</a>.</p>
+
+                <h3>7.1 Derechos de Acceso y Portabilidad</h3>
+                <ul>
+                    <li>Puedes solicitar una copia de todos tus datos en cualquier momento</li>
+                    <li>Tu información está disponible para descargar desde tu cuenta (transcripciones, notas, PDFs)
+                    </li>
+                </ul>
+
+                <h3>7.2 Derechos de Rectificación</h3>
+                <p>Puedes editar tu información en la aplicación (títulos, contenido, tags).</p>
+
+                <h3>7.3 Derechos de Eliminación</h3>
+                <ul>
+                    <li><strong>Eliminar notas individuales:</strong> Toca el menú de tres puntos y selecciona
+                        "Eliminar". Las notas van a la papelera por 30 días</li>
+                    <li><strong>Vaciar papelera:</strong> Elimina permanentemente las notas desde la papelera</li>
+                </ul>
+
+                <h3>7.4 Derecho al Olvido y Eliminación de Cuenta</h3>
+                <p>Tienes el derecho absoluto de eliminar tu cuenta y todos los datos asociados de forma
+                    <strong>permanente e inmediata</strong>.</p>
+
+                <div class="privacy-highlight">
+                    <strong>Eliminación desde la Aplicación:</strong> Puedes eliminar tu cuenta directamente desde la
+                    app:
+                    <ol style="margin-top: 0.5rem;">
+                        <li>Abre LiveNotes en tu dispositivo</li>
+                        <li>Ve a Ajustes (Settings)</li>
+                        <li>Selecciona "Cuenta"</li>
+                        <li>Toca "Eliminar Cuenta"</li>
+                        <li>Confirma la acción</li>
+                    </ol>
+                    <p style="margin-bottom: 0;">Esta acción es <strong>inmediata, permanente e irreversible</strong>.
+                        Todos tus datos (notas, audios, transcripciones, resúmenes, perfil y configuraciones) se
+                        eliminarán sin posibilidad de recuperación.</p>
+                </div>
+
+                <p>Para información detallada sobre el proceso de eliminación de cuenta, los datos que se borran y las
+                    consecuencias, consulta nuestra <a href="eliminar-cuenta-livenotes.html"
+                        style="color: #ff5858; text-decoration: none; border-bottom: 1px solid #ff5858;">Página de
+                        Eliminación de Cuenta</a>.</p>
+
+                <h3>7.5 Cómo Ejercer tus Derechos</h3>
+                <ul>
+                    <li><strong>Contacta a:</strong> jeanescobar10@hotmail.com</li>
+                    <li><strong>Incluye:</strong> Tu ID de usuario y descripción clara de tu solicitud</li>
+                </ul>
+
+                <h2>8. CONSENTIMIENTO DE USUARIO</h2>
+                <p>Al registrarte en LiveNotes aceptas explícitamente:</p>
+                <ul>
+                    <li>El procesamiento de tus audios mediante OpenAI Whisper para transcripción</li>
+                    <li>El envío de transcripciones a Groq Llama para generación de resúmenes</li>
+                    <li>El almacenamiento de tus datos en Supabase (región EU-WEST-1)</li>
+                    <li>Esta Política de Privacidad y nuestros Términos de Servicio</li>
+                </ul>
+                <p>Si no aceptas estos términos, no podrás usar la aplicación.</p>
+
+                <h2>9. RETENCIÓN DE DATOS</h2>
+                <p>Los siguientes períodos de retención aplican mientras <strong>mantienes tu cuenta activa</strong>:
+                </p>
+                <table class="privacy-table">
+                    <thead>
+                        <tr>
+                            <th>Tipo de Dato</th>
+                            <th>Período de Retención</th>
+                            <th>Motivo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Notas activas</td>
+                            <td>Mientras mantengas la cuenta</td>
+                            <td>Acceso del usuario</td>
+                        </tr>
+                        <tr>
+                            <td>Notas en papelera</td>
+                            <td>30 días</td>
+                            <td>Posibilidad de recuperación</td>
+                        </tr>
+                        <tr>
+                            <td>Datos de carpetas</td>
+                            <td>Mientras mantengas la cuenta</td>
+                            <td>Organización del usuario</td>
+                        </tr>
+                        <tr>
+                            <td>Logs de servidor</td>
+                            <td>90 días</td>
+                            <td>Debugging y auditoría</td>
+                        </tr>
+                        <tr>
+                            <td>Tokens de sesión expirados</td>
+                            <td>Inmediato</td>
+                            <td>Seguridad</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="privacy-highlight">
+                    <strong>⚠️ Importante - Eliminación de Cuenta:</strong> Cuando eliminas tu cuenta desde la
+                    aplicación (Settings → Cuenta → Eliminar Cuenta), <strong>TODOS tus datos personales se eliminan de
+                        forma inmediata y permanente</strong>, incluyendo:
+                    <ul style="margin-top: 0.5rem; margin-bottom: 0;">
+                        <li>Cuenta de usuario (nombre, email, contraseña)</li>
+                        <li>Todas las notas, audios y archivos</li>
+                        <li>Transcripciones y resúmenes</li>
+                        <li>Carpetas y metadata</li>
+                        <li>Configuraciones y preferencias</li>
+                        <li>Historial de actividad y tokens de sesión</li>
+                    </ul>
+                    <p style="margin-top: 0.5rem; margin-bottom: 0;">No se conservan copias de respaldo ni períodos de
+                        retención. La eliminación es completa, inmediata y permanente. Para más detalles, consulta
+                        nuestra <a href="eliminar-cuenta-livenotes.html" style="color: #ff5858;">Página de Eliminación
+                            de Cuenta</a>.</p>
+                </div>
+                <h2>10. COOKIES Y TECNOLOGÍA DE SEGUIMIENTO</h2>
+                <p>LiveNotes no utiliza cookies de seguimiento. Sin embargo:</p>
+                <ul>
+                    <li>Los tokens de autenticación se almacenan localmente para mantener tu sesión</li>
+                    <li>Los datos de sesión se eliminan cuando cierras sesión</li>
+                </ul>
+
+                <h2>11. PRIVACIDAD DE MENORES</h2>
+                <p>LiveNotes no está dirigida a menores de 13 años (o la edad de mayoría digital en tu jurisdicción). No
+                    recopilamos conscientemente información de menores. Si descubrimos que hemos recopilado información
+                    de un menor sin consentimiento parental, la eliminaremos inmediatamente.</p>
+
+                <h2>12. CAMBIOS A ESTA POLÍTICA</h2>
+                <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Los cambios significativos se te
+                    notificarán:</p>
+                <ul>
+                    <li>Mediante email</li>
+                    <li>Notificación en la aplicación</li>
+                    <li>Actualización del "Fecha de última modificación" en esta página</li>
+                </ul>
+                <p>Tu continuo uso de la Aplicación tras cambios implica tu aceptación de la política actualizada.</p>
+
+                <h2>13. CONFORMIDAD LEGAL</h2>
+                <h3>13.1 RGPD (Unión Europea)</h3>
+                <p>Si eres residente de la UE, tienes derechos adicionales bajo RGPD:</p>
+                <ul>
+                    <li>Derecho de acceso, rectificación, eliminación</li>
+                    <li>Derecho a restringir el procesamiento</li>
+                    <li>Derecho a la portabilidad de datos</li>
+                    <li>Derecho a oponerme a procesamiento</li>
+                    <li>Derechos relacionados con perfilado automatizado</li>
+                </ul>
+                <p><strong>Responsable de Protección de Datos (DPO):</strong> Jean Escobar - jeanescobar10@hotmail.com
+                </p>
+
+                <h3>13.2 CCPA (California)</h3>
+                <p>Si eres residente de California, tienes derecho a:</p>
+                <ul>
+                    <li>Saber qué información recopilamos</li>
+                    <li>Solicitar eliminación de datos personales</li>
+                    <li>Optar por no vender tus datos (no aplicable, no vendemos)</li>
+                </ul>
+
+                <h3>13.3 Otras Jurisdicciones</h3>
+                <p>LiveNotes respeta la privacidad bajo las leyes aplicables en tu jurisdicción.</p>
+
+                <h2>14. CONTACTO</h2>
+                <div class="contact-box">
+                    <p>Para preguntas sobre esta Política de Privacidad:</p>
+                    <ul>
+                        <li><strong>Email:</strong> jeanescobar10@hotmail.com</li>
+                        <li><strong>Teléfono:</strong> +57-3043105872</li>
+                        <li><strong>Tiempo de respuesta:</strong> Responderemos solicitudes en 14 días hábiles</li>
+                    </ul>
+                </div>
+
+                <h2>15. INFORMACIÓN TÉCNICA ADICIONAL</h2>
+                <h3>15.1 APIs y Servicios Utilizados</h3>
+                <ul>
+                    <li>Supabase GoTrue: Autenticación</li>
+                    <li>Supabase Postgrest: Base de datos</li>
+                    <li>Supabase Storage: Almacenamiento de archivos</li>
+                    <li>Google OAuth 2.0: Autenticación alternativa</li>
+                </ul>
+
+                <h3>15.2 Datos Técnicos Recopilados</h3>
+                <ul>
+                    <li>Versión de la aplicación</li>
+                    <li>Versión del SO Android</li>
+                    <li>Modelo de dispositivo (para debugging)</li>
+                    <li>Estados de errores (sin información personal)</li>
+                </ul>
+
+                <h3>15.3 Procesamiento de Voz</h3>
+                <ul>
+                    <li>Los archivos de audio se almacenan encriptados</li>
+                    <li>La transcripción se realiza con OpenAI Whisper (vía Supabase) y requiere conexión a internet
+                    </li>
+                    <li>Los resúmenes se generan con Groq Llama usando solo la transcripción de texto</li>
+                    <li>El audio no se utiliza para entrenar modelos de IA propios</li>
+                </ul>
+
+                <h2>16. ACEPTACIÓN</h2>
+                <p>Al descargar y utilizar LiveNotes, aceptas esta Política de Privacidad y nuestros Términos de
+                    Servicio.</p>
+
+                <div class="privacy-highlight">
+                    <strong>Última actualización: 15 de enero de 2026</strong>
+                </div>
+            </div>
+</body>
+</html>
